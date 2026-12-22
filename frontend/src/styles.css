@@ -1,0 +1,294 @@
+body {
+  margin: 0;
+  background: #f4f2f8;
+  color: #2f2541;
+  font-size: 16px;
+}
+button,
+a,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
+a {
+  color: #503c83;
+}
+.page {
+  min-height: 100vh;
+  padding: 48px 0;
+}
+.content {
+  max-width: 1000px;
+}
+.purple {
+  background: linear-gradient(135deg, #9288ac, #6b559e);
+  color: white;
+}
+.purple .content {
+  max-width: 760px;
+}
+.welcome {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 40px 16px;
+}
+.welcome-topics {
+  margin-top: 48px;
+  opacity: 0.9;
+}
+.eyebrow {
+  font-size: 0.9rem;
+  letter-spacing: 0.16em;
+}
+.account-card {
+  max-width: 460px;
+  margin: auto;
+}
+.account-card .alert {
+  margin-top: 16px;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+input,
+select,
+textarea {
+  margin-top: 7px;
+}
+.btn {
+  padding: 0.8rem 1.1rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+.btn-primary,
+.btnSiguiente {
+  background: #6750a4;
+  border-color: #6750a4;
+  color: white;
+}
+.btn-primary:hover,
+.btnSiguiente:hover {
+  background: #503c83;
+  border-color: #503c83;
+  color: white;
+}
+.btn-outline-primary {
+  color: #503c83;
+  border-color: #6750a4;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary.active {
+  background: #6750a4;
+  border-color: #6750a4;
+  color: white;
+}
+.boton-respuesta,
+.boton-jugar {
+  color: white;
+  padding: 1rem;
+}
+.btnCrearCuenta,
+.btnVolverPrincipal {
+  color: #312450;
+}
+.btnCrearCuenta:hover,
+.btnVolverPrincipal:hover {
+  color: #312450;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+.stat-card,
+.editor-card {
+  padding: 24px;
+  border: 1px solid #e0d8eb;
+  background: white;
+  border-radius: 12px;
+}
+.stat-card h3 {
+  font-size: 1rem;
+}
+.stat-card p {
+  font-size: 2rem;
+  margin-bottom: 0;
+  color: #6750a4;
+  font-weight: 700;
+}
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.btn-categoria {
+  padding: 24px;
+  font-size: 1.2rem;
+}
+.btn-categoria small {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-top: 8px;
+}
+.game-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.question {
+  font-size: 1.75rem;
+  margin: 30px 0 24px;
+}
+.feedback {
+  min-height: 26px;
+  font-weight: 600;
+}
+.timer {
+  margin-top: 20px;
+}
+.progress {
+  height: 12px;
+}
+.result-card {
+  text-align: center;
+  padding: 28px 0;
+}
+.result-score {
+  font-size: 4rem;
+  font-weight: 700;
+}
+.result-score span {
+  font-size: 1.3rem;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 24px 0 0;
+}
+.filters label {
+  flex: 1;
+  min-width: 140px;
+}
+.question-list {
+  display: grid;
+  gap: 16px;
+}
+.option-edit {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 8px 0;
+}
+.option-edit input[type="radio"] {
+  width: 20px;
+  height: 20px;
+}
+.check-label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.check-label input {
+  margin: 0;
+  width: 20px;
+  height: 20px;
+}
+.table {
+  vertical-align: middle;
+}
+.table th {
+  white-space: nowrap;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: #6750a4;
+  box-shadow: 0 0 0 0.2rem #6750a430;
+}
+.btn:focus-visible,
+a:focus-visible {
+  outline: 3px solid #ffd54f;
+  outline-offset: 3px;
+}
+.boton-respuestajuego:disabled {
+  cursor: default;
+}
+.boton-respuestajuego:disabled:not(.respuesta-correcta):not(
+    .respuesta-incorrecta
+  ) {
+  opacity: 0.65;
+  transform: none;
+}
+.alert {
+  color: #5d1720;
+}
+.alert-success {
+  color: #145b39;
+}
+@media (max-width: 600px) {
+  .page {
+    padding: 28px 0;
+  }
+  .content {
+    padding: 0 20px;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  .titulo {
+    font-size: 2rem !important;
+  }
+  .bienvenida {
+    font-size: 2.7rem !important;
+  }
+  .question {
+    font-size: 1.4rem;
+  }
+  .stat-card {
+    padding: 16px;
+  }
+  .game-heading {
+    flex-direction: column;
+  }
+  .editor-card {
+    padding: 18px;
+  }
+  .filters label {
+    min-width: 120px;
+  }
+  .welcome-topics {
+    line-height: 2;
+  }
+}
+
+.table td a {
+  white-space: nowrap;
+  display: inline-block;
+  padding: 0.3rem 0;
+}
+.abandon-confirm {
+  padding: 18px;
+  border: 1px solid #ffffff80;
+  border-radius: 12px;
+}
+.modal-title {
+  color: #503c83;
+}
+.modal-content {
+  border-radius: 16px;
+}
+.Toastify__toast-container {
+  z-index: 9999;
+}
+.modal-body label {
+  color: #312450;
+}

@@ -1,0 +1,770 @@
+[
+  {
+    "category": "geografia",
+    "text": "¿Cuál es la capital de Australia?",
+    "options": [
+      "Sídney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es el océano más grande del planeta?",
+    "options": [
+      "Atlántico",
+      "Índico",
+      "Pacífico",
+      "Ártico"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿En qué continente se encuentra la mayor parte de Egipto?",
+    "options": [
+      "África",
+      "Asia",
+      "Europa",
+      "Oceanía"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es la capital de Canadá?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Montreal",
+      "Ottawa"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Cuántas cuerdas tiene una guitarra clásica?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "Doce"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Quién compuso la Novena Sinfonía en re menor, op. 125?",
+    "options": [
+      "Mozart",
+      "Beethoven",
+      "Bach",
+      "Chopin"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿A qué banda perteneció Freddie Mercury?",
+    "options": [
+      "Queen",
+      "The Beatles",
+      "Pink Floyd",
+      "U2"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué instrumento musical tiene teclas, cuerdas y martillos?",
+    "options": [
+      "Órgano",
+      "Acordeón",
+      "Flauta",
+      "Piano"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Quién dirigió la película Titanic de 1997?",
+    "options": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué actor interpretó a Jack en Titanic?",
+    "options": [
+      "Brad Pitt",
+      "Leonardo DiCaprio",
+      "Tom Cruise",
+      "Matt Damon"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué película presenta el personaje de Darth Vader?",
+    "options": [
+      "Star Wars",
+      "Star Trek",
+      "Matrix",
+      "Dune"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Quién dirigió la película Pulp Fiction?",
+    "options": [
+      "Martin Scorsese",
+      "Sofia Coppola",
+      "Francis Ford Coppola",
+      "Quentin Tarantino"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Quién fue el maestro de Platón?",
+    "options": [
+      "Aristóteles",
+      "Sócrates",
+      "Descartes",
+      "Epicuro"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Quién escribió Crítica de la razón pura?",
+    "options": [
+      "Immanuel Kant",
+      "Friedrich Nietzsche",
+      "David Hume",
+      "Voltaire"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿A qué filósofo se atribuye 'Pienso, luego existo'?",
+    "options": [
+      "Hegel",
+      "Descartes",
+      "Platón",
+      "Pascal"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Quién escribió Así habló Zaratustra?",
+    "options": [
+      "Karl Marx",
+      "Jean-Paul Sartre",
+      "Kant",
+      "Friedrich Nietzsche"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es la capital de Francia?",
+    "options": [
+      "París",
+      "Roma",
+      "Madrid",
+      "Niza"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿En qué continente está Brasil?",
+    "options": [
+      "América",
+      "Europa",
+      "Asia",
+      "Oceanía"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Qué país tiene forma de bota?",
+    "options": [
+      "Grecia",
+      "Portugal",
+      "Italia",
+      "Noruega"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es la capital de Chile?",
+    "options": [
+      "Lima",
+      "Bogotá",
+      "Quito",
+      "Santiago"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es el país de mayor superficie?",
+    "options": [
+      "Rusia",
+      "Canadá",
+      "China",
+      "India"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿En qué continente está Japón?",
+    "options": [
+      "Asia",
+      "África",
+      "Oceanía",
+      "Europa"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Qué océano está al este de Argentina?",
+    "options": [
+      "Atlántico",
+      "Pacífico",
+      "Índico",
+      "Ártico"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es la capital de Uruguay?",
+    "options": [
+      "Asunción",
+      "Santiago",
+      "La Paz",
+      "Montevideo"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Qué cordillera separa Argentina y Chile?",
+    "options": [
+      "Los Andes",
+      "Los Alpes",
+      "Los Pirineos",
+      "Himalaya"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Dónde se encuentra la torre Eiffel?",
+    "options": [
+      "París",
+      "Londres",
+      "Berlín",
+      "Viena"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Cuál es la capital de España?",
+    "options": [
+      "Sevilla",
+      "Barcelona",
+      "Madrid",
+      "Bilbao"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "geografia",
+    "text": "¿Qué país tiene a Lisboa como capital?",
+    "options": [
+      "Italia",
+      "España",
+      "Francia",
+      "Portugal"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Cuántas notas tiene la escala diatónica?",
+    "options": [
+      "Siete",
+      "Cinco",
+      "Doce",
+      "Tres"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué instrumento tocaba principalmente Astor Piazzolla?",
+    "options": [
+      "Violín",
+      "Bandoneón",
+      "Flauta",
+      "Arpa"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué banda grabó Abbey Road?",
+    "options": [
+      "Nirvana",
+      "Queen",
+      "The Beatles",
+      "The Doors"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué instrumento pertenece a la familia de percusión?",
+    "options": [
+      "Violín",
+      "Oboe",
+      "Fagot",
+      "Tambor"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Quién es conocido como el Rey del Pop?",
+    "options": [
+      "Prince",
+      "Elvis Presley",
+      "Michael Jackson",
+      "David Bowie"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué instrumento tiene generalmente seis cuerdas?",
+    "options": [
+      "Violonchelo",
+      "Violín",
+      "Guitarra",
+      "Trombón"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué significa cantar a capela?",
+    "options": [
+      "Cantar en latín",
+      "Cantar muy fuerte",
+      "Sin acompañamiento instrumental",
+      "Cantar en dúo"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué compositor escribió Las cuatro estaciones?",
+    "options": [
+      "Chopin",
+      "Bach",
+      "Debussy",
+      "Vivaldi"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿De qué país era Wolfgang Amadeus Mozart, según las fronteras actuales?",
+    "options": [
+      "Austria",
+      "Francia",
+      "Italia",
+      "Bélgica"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Cuál es un género musical rioplatense?",
+    "options": [
+      "Country",
+      "Tango",
+      "Reggae",
+      "Flamenco"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Qué instrumento se toca con un arco?",
+    "options": [
+      "Violín",
+      "Trompeta",
+      "Clarinete",
+      "Saxofón"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "musica",
+    "text": "¿Quién fue el cantante de Soda Stereo?",
+    "options": [
+      "Charly García",
+      "Luis Alberto Spinetta",
+      "Fito Páez",
+      "Gustavo Cerati"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué estudio creó Toy Story?",
+    "options": [
+      "Pixar",
+      "DreamWorks",
+      "Studio Ghibli",
+      "Aardman"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Cómo se llama el ogro verde de DreamWorks?",
+    "options": [
+      "Shrek",
+      "Fiona",
+      "Burro",
+      "Gato con Botas"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué película argentina ganó el Óscar en 2010?",
+    "options": [
+      "El secreto de sus ojos",
+      "Relatos salvajes",
+      "Nueve reinas",
+      "Argentina, 1985"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Quién dirigió Jurassic Park?",
+    "options": [
+      "Tim Burton",
+      "James Cameron",
+      "Peter Jackson",
+      "Steven Spielberg"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué personaje usa un látigo y un sombrero?",
+    "options": [
+      "James Bond",
+      "Indiana Jones",
+      "Superman",
+      "Sherlock Holmes"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué actor interpretó a Neo en Matrix?",
+    "options": [
+      "Tom Hanks",
+      "Keanu Reeves",
+      "Matt Damon",
+      "Johnny Depp"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué película incluye la canción Libre soy?",
+    "options": [
+      "Moana",
+      "Frozen",
+      "Enredados",
+      "Valiente"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿En qué saga aparece Hogwarts?",
+    "options": [
+      "Los juegos del hambre",
+      "Star Wars",
+      "El señor de los anillos",
+      "Harry Potter"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Cómo se llama el vaquero de Toy Story?",
+    "options": [
+      "Rex",
+      "Buzz",
+      "Woody",
+      "Slinky"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué director hizo El viaje de Chihiro?",
+    "options": [
+      "Akira Kurosawa",
+      "Hayao Miyazaki",
+      "Bong Joon-ho",
+      "Isao Takahata"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué película presenta al león Simba?",
+    "options": [
+      "Zootopia",
+      "Madagascar",
+      "El rey león",
+      "Bambi"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "cine",
+    "text": "¿Qué superhéroe vive en Ciudad Gótica?",
+    "options": [
+      "Iron Man",
+      "Spider-Man",
+      "Thor",
+      "Batman"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Quién escribió La República?",
+    "options": [
+      "Hume",
+      "Kant",
+      "Platón",
+      "Epicuro"
+    ],
+    "correct": 2,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué rama estudia la moral?",
+    "options": [
+      "Ética",
+      "Lógica",
+      "Estética",
+      "Ontología"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué rama estudia la belleza y el arte?",
+    "options": [
+      "Ética",
+      "Estética",
+      "Epistemología",
+      "Metafísica"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Quién fue alumno de Platón?",
+    "options": [
+      "Nietzsche",
+      "Descartes",
+      "Locke",
+      "Aristóteles"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué rama estudia el conocimiento?",
+    "options": [
+      "Estética",
+      "Epistemología",
+      "Ética",
+      "Filosofía política"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué filósofo es asociado con la mayéutica?",
+    "options": [
+      "Kant",
+      "Sócrates",
+      "Hegel",
+      "Rousseau"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué corriente se asocia con Jean-Paul Sartre?",
+    "options": [
+      "Estoicismo",
+      "Existencialismo",
+      "Empirismo",
+      "Racionalismo"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué filósofo es asociado con el mito de la caverna?",
+    "options": [
+      "Sartre",
+      "Descartes",
+      "Spinoza",
+      "Platón"
+    ],
+    "correct": 3,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué rama estudia las formas del razonamiento válido?",
+    "options": [
+      "Lógica",
+      "Estética",
+      "Ética",
+      "Axiología"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Quién escribió El contrato social?",
+    "options": [
+      "Karl Marx",
+      "Jean-Jacques Rousseau",
+      "David Hume",
+      "Montesquieu"
+    ],
+    "correct": 1,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué pensador escribió junto a Engels el Manifiesto comunista?",
+    "options": [
+      "Karl Marx",
+      "Hegel",
+      "Nietzsche",
+      "Kant"
+    ],
+    "correct": 0,
+    "points": 1
+  },
+  {
+    "category": "filosofia",
+    "text": "¿Qué filósofo es conocido por su defensa del empirismo?",
+    "options": [
+      "Descartes",
+      "Platón",
+      "Leibniz",
+      "David Hume"
+    ],
+    "correct": 3,
+    "points": 1
+  }
+]

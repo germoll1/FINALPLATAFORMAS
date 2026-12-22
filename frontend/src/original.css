@@ -1,0 +1,248 @@
+.registro {
+  padding: 10px;
+  margin: auto;
+}
+
+.row {
+  padding: 30px;
+  size: auto;
+}
+
+.btnVolverMenu {
+  padding: 30px;
+  margin-top: 20px;
+}
+
+#pantallaBienvenida {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6750a4, #312450);
+  color: white;
+}
+
+#pantallaLogin {
+  min-height: 100vh;
+}
+
+:root {
+  --color-principal: #6750a4;
+  --color-principal-oscuro: #503c83;
+  --color-secundario: #03dac6;
+  --color-fondo: #f7f2fa;
+  --color-correcto: #2e7d32;
+  --color-incorrecto: #b3261e;
+  --color-juego: #f5f5f5;
+
+  --color-base: #503c83;
+  --color-medio: #735fa1;
+  --color-login: #b6a9d4;
+  --color-fondo: #f4f2f8;
+  --color-tarjeta: #ffffff;
+  --color-acento: #ffd54f;
+  --color-crear: #eeb90b;
+
+  --fuente-tituloprincipal: 4rem;
+  --fuente-titulo: 3rem; /* Para pantallas de bienvenida o puntajes grandes */
+  --fuente-pregunta: 1.75rem; /* Para el texto principal de la trivia */
+  --fuente-opcion: 1.2rem; /* Para el texto dentro de los botones A, B, C, D */
+  --fuente-badge: 0.9rem;
+
+  --borde-redondeado: 12px;
+}
+
+/* Pantalla del juego */
+#pantallaJuego {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #9288ac, #6b559e);
+  color: white;
+}
+
+#pantallaLogin {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #9288ac, #6b559e);
+  color: white;
+}
+
+#pantallaRegistro {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #9288ac, #6b559e);
+  color: white;
+}
+
+/* Botones de respuestas */
+.btn-respuesta {
+  background-color: var(--color-principal);
+  color: white;
+  border: none;
+}
+
+.btn-respuesta:hover {
+  background-color: var(--color-principal-oscuro);
+  color: white;
+}
+
+.btnSiguiente {
+  background-color: var(--color-principal);
+  color: white;
+  border: none;
+}
+
+.btnSiguiente:hover {
+  background-color: var(--color-principal-oscuro);
+  color: white;
+}
+
+.btnCrearCuenta {
+  background-color: var(--color-acento);
+  color: white;
+  border: none;
+}
+
+.btnCrearCuenta:hover {
+  background-color: var(--color-crear);
+  color: white;
+}
+
+.btnVolverPrincipal {
+  background-color: var(--color-acento);
+  color: white;
+  border: none;
+}
+
+.btnVolverPrincipal:hover {
+  background-color: var(--color-crear);
+  color: white;
+}
+
+/* Mensajes */
+/*.respuesta-correcta {
+    color: var(--color-correcto);
+}
+
+.respuesta-incorrecta {
+    color: var(--color-incorrecto);
+}
+*/
+
+.boton-respuesta {
+  background-color: var(--color-base);
+  color: var(--color-medio);
+  font-size: var(--fuente-opcion);
+  font-weight: 600;
+  border-radius: var(--borde-redondeado);
+  border: none; /* Quita el borde por defecto */
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.boton-respuesta:hover {
+  background-color: var(
+    --color-base
+  ) !important; /* !important asegura que Bootstrap no te pise el color */
+  transform: translateY(-3px);
+  color: white;
+  box-shadow: 0 8px 15px rgba(80, 60, 131, 0.25);
+}
+
+.titulo {
+  font-size: var(--fuente-titulo) !important;
+}
+
+.bienvenida {
+  font-size: var(--fuente-tituloprincipal) !important;
+}
+
+.boton-respuestajuego {
+  display: block;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+
+  /* Colores y tipografía */
+  background-color: var(--color-medio);
+  color: var(--color-tarjeta);
+  font-size: var(--fuente-opcion);
+  font-weight: 600;
+
+  /* Estructura del botón */
+  border: none;
+  border-radius: var(--borde-redondeado);
+  cursor: pointer;
+  text-align: left; /* Típico de opciones A, B, C, D */
+
+  /* ⚠️ LA CLAVE: Transición suave para que no cambie de golpe */
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  box-shadow: 0 4px 6px rgba(80, 60, 131, 0.1); /* Sombra inicial muy tenue */
+}
+
+/* 2. ESTADO HOVER (MOUSE ENCIMA) */
+.boton-respuestajuego:hover {
+  /* Cambia al morado más oscuro de tu paleta */
+  background-color: var(--color-base);
+
+  /* Efecto de elevación (sube 3 píxeles) */
+  transform: translateY(-3px);
+
+  /* La sombra se vuelve más pronunciada al "elevarse" el botón */
+  box-shadow: 0 8px 15px rgba(80, 60, 131, 0.25);
+}
+
+/* 3. ESTADO ACTIVE (CUANDO EL USUARIO HACE CLIC) */
+/* Añadir esto da un feedback táctil excelente: el botón se "hunde" al presionarlo */
+.boton-respuestajuego:active {
+  background-color: var(--color-medio);
+  color: var(--color-tarjeta);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(80, 60, 131, 0.2);
+}
+
+.boton-jugar {
+  background-color: var(--color-base);
+  color: var(--color-medio);
+  font-size: var(--fuente-opcion);
+  font-weight: 600;
+  border-radius: var(--borde-redondeado);
+  border: none; /* Quita el borde por defecto */
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.boton-jugar:hover {
+  background-color: var(
+    --color-base
+  ) !important; /* !important asegura que Bootstrap no te pise el color */
+  transform: translateY(-3px);
+  color: white;
+  border: 2px solid #2e0307;
+  box-shadow: 0 8px 15px rgba(80, 60, 131, 0.25);
+}
+
+/* RESPUESTA CORRECTA */
+.boton-respuestajuego.respuesta-correcta,
+.boton-respuestajuego.respuesta-correcta:hover,
+.boton-respuestajuego.respuesta-correcta:active,
+.boton-respuestajuego.respuesta-correcta:disabled {
+  background-color: #3c7259;
+  color: white;
+  border: 2px solid #03351e;
+  opacity: 1;
+  transform: none;
+}
+
+/* RESPUESTA INCORRECTA */
+.boton-respuestajuego.respuesta-incorrecta,
+.boton-respuestajuego.respuesta-incorrecta:hover,
+.boton-respuestajuego.respuesta-incorrecta:active,
+.boton-respuestajuego.respuesta-incorrecta:disabled {
+  background-color: #c51123;
+  color: white;
+  border: 2px solid #2e0307;
+  opacity: 1;
+  transform: none;
+}

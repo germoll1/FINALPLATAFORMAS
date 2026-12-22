@@ -1,0 +1,98 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int       @id @default(autoincrement())
+  name     String
+  email    String    @unique @db.VarChar(254)
+  password String
+  role     String    @default("usuario")
+  sessions Session[]
+  games    Game[]
+}
+
+model Session {
+  id      String   @id
+  userId  Int
+  user    User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expires DateTime
+}
+
+model Category {
+  id        String     @id
+  questions Question[]
+  games     Game[]
+}
+
+model Question {
+  id       Int      @id @default(autoincrement())
+  text     String   @unique @db.VarChar(500)
+  category String
+  topic    Category @relation(fields: [category], references: [id])
+  points   Int      @default(1)
+  active   Boolean  @default(true)
+  source   String   @default("local")
+  options  Option[]
+  rounds   Round[]
+}
+
+model Option {
+  id         Int      @id @default(autoincrement())
+  questionId Int
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  text       String   @db.VarChar(250)
+  correct    Boolean
+  answers    Answer[]
+}
+
+model Game {
+  id         Int       @id @default(autoincrement())
+  userId     Int
+  user       User      @relation(fields: [userId], references: [id])
+  category   String
+  topic      Category  @relation(fields: [category], references: [id])
+  mode       String
+  status     String    @default("activa")
+  // Solo una partida abierta por usuario. Las finalizadas tienen NULL.
+  activeUser Int?      @unique
+  created    DateTime  @default(now())
+  deadline   DateTime
+  finished   DateTime?
+  reason     String?
+  index      Int       @default(0)
+  rounds     Round[]
+
+  @@index([userId, created])
+}
+
+model Round {
+  id         Int       @id @default(autoincrement())
+  gameId     Int
+  game       Game      @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  position   Int
+  questionId Int?
+  question   Question? @relation(fields: [questionId], references: [id], onDelete: SetNull)
+  // Copia histórica para poder editar o borrar el original durante el juego.
+  snapshot   Json
+  answer     Answer?
+
+  @@unique([gameId, position])
+}
+
+model Answer {
+  id       Int     @id @default(autoincrement())
+  roundId  Int     @unique
+  round    Round   @relation(fields: [roundId], references: [id], onDelete: Cascade)
+  optionId Int?
+  option   Option? @relation(fields: [optionId], references: [id], onDelete: SetNull)
+  selected Int?
+  correct  Boolean
+  points   Int
+  timeout  Boolean
+}

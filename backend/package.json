@@ -1,0 +1,31 @@
+{
+  "name": "desafio-final-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "configurar": "node src/configure.js",
+    "migrar": "prisma migrate deploy",
+    "seed": "node prisma/seed.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.2",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "he": "^1.2.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "prisma": "6.19.2",
+    "zod": "^4.0.0"
+  },
+  "overrides": {
+    "deepmerge-ts": "8.0.0",
+    "effect": "3.22.1"
+  }
+}

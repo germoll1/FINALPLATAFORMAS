@@ -1,0 +1,22 @@
+{
+  "name": "desafio-final-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.0",
+    "bootstrap": "^5.3.8",
+    "axios": "^1.12.0",
+    "react-bootstrap": "^2.10.10",
+    "react-toastify": "^11.0.0",
+    "react-hook-form": "^7.60.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}
